@@ -1,0 +1,55 @@
+site_name: OXI
+site_url: https://anodyne-technologies.github.io/OXI/
+site_description: Unity documentation for OXI by Anodyne
+repo_url: https://github.com/Anodyne-Technologies/OXI
+repo_name: Anodyne-Technologies/OXI
+
+plugins:
+  - search
+  - panzoom:
+      mermaid: true
+      images: true
+      full_screen: true
+      always_show_hint: false
+      hint_location: "bottom"
+
+theme:
+  name: material
+  palette:
+    - scheme: slate
+      primary: indigo
+      accent: cyan
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+    - scheme: default
+      primary: indigo
+      accent: cyan
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+  features:
+    - navigation.sections
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+
+nav:
+  - Overview: index.md
+  - User Guide:
+      - Getting Started: UserGuide/01-Getting-Started.md
+  - Scripting API: ScriptingAPI/Index.md
+  - Changelog: changelog.md
